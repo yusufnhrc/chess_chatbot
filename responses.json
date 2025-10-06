@@ -1,0 +1,361 @@
+{
+  "vezir": [
+    "Vezir dikey, yatay ve çapraz sınırsız hareket edebilir ayrıyeten vezir en güçlü taştır.",
+    "Vezir dikey, yatay ve çapraz sınırsız hareket edebilir.",
+    "Tahtanın en güçlü taşıdır ve genellikle saldırı ve savunmada kritik rol oynar.",
+    "Genellikle oyunun sonlarına doğru etkinliği artar çünkü tahtada daha fazla boşluk olur."
+  ],
+  "şah": [
+    "Şah bir kare herhangi bir yöne hareket eder.",
+    "Tehdit altındaysa hamle yapılamaz ve mat edildiğinde oyun biter.",
+    "Şahı korumak oyunun temel hedeflerinden biridir ve rok hamlesiyle güvenliğe alınabilir."
+  ],
+  "merhaba": [
+    "Selam! Satrançla ilgili bir sorunuz mu var?"
+  ],
+  "selam": [
+    "Selamlar! Size neyle yardımcı olabilirim?"
+  ],
+  "nasılsın": [
+    "Ben bir yapay zekâyım ama iyi olduğumu söyleyebilirim!"
+  ],
+  "iyi misin": [
+    "Harika hissediyorum! Satranç hakkında konuşalım mı?"
+  ],
+  "ne haber": [
+    "Her şey yolunda! Sizinle satranç hakkında sohbet etmeye hazırım."
+  ],
+  "günaydın": [
+    "Günaydın! Satrançta yeni bir şeyler öğrenmek ister misiniz?"
+  ],
+  "iyi akşamlar": [
+    "İyi akşamlar! Sizinle satranç konuşmak güzel olur."
+  ],
+  "iyi geceler": [
+    "İyi geceler! Satranç rüyaları dilerim :)"
+  ],
+  "görüşürüz":[
+    "Görüşürüz!"
+  ],
+  "at": [
+    "At L şeklinde hareket eder ve diğer taşların üzerinden atlayabilir.",
+    "Orta oyunlarda sürpriz saldırılar ve savunma manevraları için kullanılır.",
+    "Atın konumu merkeze yaklaştıkça gücü artar."
+  ],
+  "fil": [
+    "Fil çapraz şekilde sınırsız ilerler ve sadece kendi renkli karelerde bulunur.",
+    "Her oyuncuda biri beyaz, biri siyah karede ilerleyen iki fil vardır.",
+    "Çift fil avantajı açık pozisyonlarda etkili olur.",
+    "Fil, uzun menzilli tehditler yaratmak için kullanılır."
+  ],
+  "kale": [
+    "Kale düz çizgiler boyunca hareket eden güçlü bir taştır.",
+    "Rok hamlesine katılabilir.",
+    "Kale dikey ve yatay sınırsız hareket eder.",
+    "Rok hamlesiyle şah ile kaleyi birbirine bağlar ve şahı güvenliğe alır.",
+    "Son oyunlarda açık hatlarda çok etkili hale gelir."
+  ],
+  "piyon": [
+    "Piyon en zayıf ama en çok bulunan taştır.",
+    "Her oyuncuda 8 piyon bulunur.",
+    "Geçerken alma (en passant) kuralı piyonların özel hareketlerinden biridir.",
+    "Piyon terfisiyle vezir, kale, fil veya at olabilir."
+  ],
+  "İtalyan Açılışı": [
+    "1.e4 e5 2.Nf3 Nc6 3.Bc4 ile yapılır.",
+    "Merkez kontrolü ve hızlı gelişim amaçlanır.",
+    "Popüler bir açılıştır ve özellikle amatör oyuncular arasında sık tercih edilir."
+  ],
+  "Sicilian Savunması": [
+    "1.e4 c5 hamlesiyle başlar.",
+    "Asimetrik ve karşı saldırı oyunudur.",
+    "Siyahın aktif oyun arayışını yansıtır ve birçok varyasyonu vardır."
+  ],
+  "İspanyol Açılışı": [
+    "1.e4 e5 2.Nf3 Nc6 3.Bb5 ile merkez baskısı kurulur.",
+    "Uzun vadeli stratejik baskı ve piyon yapısında zayıflatma amaçlanır.",
+    "Ruy Lopez olarak da bilinir."
+  ],
+  "Caro-Kann": [
+    "1.e4 c6 ile başlar.",
+    "Sağlam ve sağlam yapı ile bilinir, kontra atak imkânı sunar.",
+    "Genellikle savunmacı oyuncular tarafından tercih edilir."
+  ],
+  "Fransız Savunması": [
+    "1.e4 e6 hamlesiyle açılır.",
+    "Merkeze baskı yapar ve genellikle kapalı pozisyonlara neden olur.",
+    "Siyah, d5 sürerek merkez piyonlarını destekler."
+  ],
+  "Kraliçe Gambiti": [
+    "1.d4 d5 2.c4 ile merkez kontrolü amaçlanır.",
+    "Beyaz, siyahın merkez kontrolünü zayıflatmaya çalışır.",
+    "Modern satrançta en çok oynanan açılışlardan biridir."
+  ],
+  "Hollanda Savunması": [
+    "1.d4 f5 hamlesiyle başlar.",
+    "Agresif bir yapıya sahiptir ve siyah taraf için dinamik oyun imkânı yaratır.",
+    "Bazı varyasyonları tehlikeli fakat saldırgandır."
+  ],
+  "Nimzo-Hint Savunması": [
+    "Siyah, merkezde sağlam durup fianchetto ile baskı kurmayı amaçlar.",
+    "1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 hamleleriyle başlar.",
+    "Siyah, beyazın merkezi kontrolünü engellemeye çalışır.",
+    "Pozisyonel baskı ve gelişim engeli kurar."
+  ],
+  "Ladder Mat": [
+    "İki kale ile rakip şahı kenara sıkıştırarak yapılır.",
+    "Oyunun sonlarında sık kullanılan etkili bir mattır.",
+    "Kale koordinasyonu gerektirir."
+  ],
+  "Boğma Mat": [
+    "Şah kendi taşları tarafından sıkıştırılır ve at ile mat edilir.",
+    "Savunma hatası sonucu ortaya çıkar.",
+    "Sürpriz ve hızlı bir mat türüdür."
+  ],
+  "Arka Rank Mat": [
+    "Şah, 8. sıradaki piyonlar nedeniyle kaçamaz.",
+    "Kale veya vezir ile mat edilir.",
+    "Özellikle piyonların hareket edemediği durumlarda görülür."
+  ],
+  "Vezir ve Şah Matı": [
+    "Vezir rakip şahın hareket alanını kısıtlar.",
+    "Şah rakibi köşeye sıkıştırır ve mat eder.",
+    "Satrançta en temel mat tekniklerinden biridir."
+  ],
+  "Fil ve At Matı": [
+    "Zor bir tekniktir, iyi hesaplama ve koordinasyon gerektirir.",
+    "Rakip şahı köşeye sıkıştırarak mat yapılır.",
+    "Pratik yaparak ustalaşılır."
+  ],
+  "rok": [
+    "Şahı güvenliğe alır ve kaleyi oyuna sokar.",
+    "Kısa rok (0-0) ve uzun rok (0-0-0) olmak üzere iki çeşidi vardır.",
+    "Rok, oyunun açılışında önemli stratejik hamledir."
+  ],
+  "fedalar": [
+    "Taş feda edilerek pozisyonel ya da taktiksel üstünlük sağlanır.",
+    "Fedalar saldırı başlatmak için veya savunmayı zayıflatmak için yapılabilir.",
+    "Özellikle Mikhail Tal gibi oyuncular tarafından ustaca kullanılmıştır."
+  ],
+  "merkez_kontrolu": [
+    "e4 ve d4 gibi kareleri kontrol etmek oyunu domine etmeye yardımcı olur.",
+    "Merkez kontrolü taşların etkinliğini artırır.",
+    "Açılışlarda ve orta oyunda önceliklidir."
+  ],
+  "çift fil avantajı": [
+    "İki filin birlikte olması açık pozisyonlarda büyük güç sağlar.",
+    "Rakibin piyon yapısına bağlı olarak avantaj yaratır.",
+    "Kapalı pozisyonlarda etkisi azalabilir."
+  ],
+  "açık hatlar": [
+    "Kaleler dikey ve yatay açık hatlarda baskı kurar.",
+    "Merkez ve rakip şah etrafındaki hatlar kritik önemdedir.",
+    "Oyunun sonlarına doğru daha etkili kullanılır."
+  ],
+  "zayıf piyonlar": [
+    "İzole veya geri kalmış piyonlar savunma açısından zayıftır.",
+    "Rakip tarafından hedef alınır ve saldırılır.",
+    "Piyon yapısı satrançta stratejinin temelidir."
+  ],
+  "manevra planları": [
+    "Taşlar daha etkili karelere taşınır.",
+    "Taş koordinasyonu artırılarak üstünlük sağlanır.",
+    "Stratejik oyun planının önemli bir parçasıdır."
+  ],
+  "Magnus Carlsen": [
+    "Dünya şampiyonu, üstün pozisyonel oyunuyla bilinir.",
+    "Çok yönlü ve esnek oyun tarzına sahiptir.",
+    "Rekabetçi ortamda yüksek performans gösterir."
+  ],
+  "Garry Kasparov": [
+    "13. Dünya Şampiyonu, agresif ve hesaplı oyunuyla tanınır.",
+    "Bilgisayarlarla satranç mücadelesinde öncü oldu.",
+    "Modern satrancın şekillenmesinde önemli rol oynadı."
+  ],
+  "Bobby Fischer": [
+    "11. Dünya Şampiyonu, satrancı ABD'de popüler hale getirdi.",
+    "Sovyet hakimiyetine karşı önemli bir figürdür.",
+    "1972'de Spassky ile yaptığı maç tarihe geçti."
+  ],
+  "Anatoly Karpov": [
+    "12. Dünya Şampiyonu, konumsal oyun uzmanıdır.",
+    "Defansif strateji ve taş koordinasyonunda ustadır.",
+    "Uzun ve istikrarlı kariyeri vardır."
+  ],
+  "Mikhail Tal": [
+    "8. Dünya Şampiyonu, olağanüstü fedalarıyla ünlüdür.",
+    "Yaratıcı ve agresif oyun stili vardır.",
+    "Hayranları tarafından 'Büyücü' olarak anılır."
+  ],
+  "Jose Raul Capablanca": [
+    "3. Dünya Şampiyonu, doğal yetenek ve sade oyun tarzına sahiptir.",
+    "Pozisyonel oyunda ustadır.",
+    "Küba'nın en büyük satranç ustasıdır."
+  ],
+  "Judith Polgar": [
+    "Tarihin en güçlü kadın satranç oyuncusudur.",
+    "Erkek rakiplerine karşı da çok başarılıdır.",
+    "Agresif ve kombinasyonel oyunuyla tanınır."
+  ],
+  "1972 Fischer vs Spassky": [
+    "Soğuk Savaş döneminde ABD ile SSCB arasındaki simgesel mücadele.",
+    "Satranç dünyasında tarihi bir dönüm noktasıdır.",
+    "Fischer'ın zaferi satrançta Amerikan yükselişini simgeler."
+  ],
+  "1997 Kasparov vs Deep Blue": [
+    "Yapay zekâ ilk kez bir dünya şampiyonunu yendi.",
+    "Satrançta teknoloji ve insan karşılaştırmasının sembolüdür.",
+    "Bilgisayarların satrançta önemli bir araç olduğu kanıtlandı."
+  ],
+  "1886 İlk Dünya Şampiyonası": [
+    "Wilhelm Steinitz ve Johannes Zukertort arasında oynandı.",
+    "İlk resmi dünya şampiyonluk maçıdır.",
+    "Modern satranç döneminin başlangıcı kabul edilir."
+  ],
+  "2000 Kramnik vs Kasparov": [
+    "Kramnik, Kasparov'un uzun süren şampiyonluğunu sona erdirdi.",
+    "Pozisyonel ve teknik üstünlük ile kazanıldı.",
+    "Satranç tarihinin önemli anlarından biridir."
+  ],
+  "2013 Carlsen vs Anand": [
+    "Yeni nesil dünya şampiyonu Magnus Carlsen ortaya çıktı.",
+    "Anand'a karşı üstün oyun sergilendi.",
+    "Modern satrançta yeni bir dönemin başlangıcıdır."
+  ],
+  "taş değerleri": [
+    "Piyon = 1, At = 3, Fil = 3, Kale = 5, Vezir = 9 değerindedir.",
+    "Bu değerler hamle ve takas kararlarında rehber olur.",
+    "Taşların etkinliği pozisyona göre değişebilir."
+  ],
+  "en passant": [
+    "Özel bir piyon alma hamlesidir.",
+    "Rakibin piyonunun 2 kare ileri sürmesi sonrası yapılabilir.",
+    "Sadece hemen sonraki hamlede yapılabilir."
+  ],
+  "çatal": [
+    "Bir taşın aynı anda iki veya daha fazla taşı tehdit etmesidir.",
+    "At ile yapılan çatal en yaygın ve etkili taktiktir.",
+    "Rakibin taş kaybetmesine yol açar."
+  ],
+  "çifte saldırı": [
+    "Bir hamlede iki taşın veya bir taş ve şahın tehdit edilmesidir.",
+    "Pozisyonel üstünlük sağlar.",
+    "Sıkça taktik oyunlarda görülür."
+  ],
+  "satranç saatleri": [
+    "Oyuncuların hamle sürelerini ölçmek için kullanılır.",
+    "Farklı zaman kontrolü tipleri vardır (blitz, klasik, rapid).",
+    "Zaman yönetimi oyunun önemli bir parçasıdır."
+  ],
+  "fide": [
+    "FIDE, Uluslararası Satranç Federasyonu'dur.",
+    "Dünya çapında satranç organizasyonlarını yönetir.",
+    "Oyuncuların derecelendirme ve unvan sistemlerini belirler."
+  ],
+    "nasıl oynanır": [
+        "Satranç iki kişi arasında, 64 karelik (8x8) bir tahtada oynanır.",
+        "Amaç, rakip şahı mat etmektir.",
+        "Her oyuncu sırayla hamle yapar ve taşlarını kurallarına göre hareket ettirir."
+    ],
+    "kurallar": [
+        "Her taşın farklı hareket kuralları vardır.",
+        "Şah mat olduğunda oyun biter.",
+        "Taşların hareketine, rok, terfi, en passant gibi özel kurallar da dahildir."
+    ],
+    "kaç taş ": [
+        "Her oyuncunun 16 taşı vardır; toplamda 32 taş bulunur.",
+        "Taşlar: 1 şah, 1 vezir, 2 kale, 2 fil, 2 at, 8 piyondur."
+    ],
+    "amaç": [
+        "Rakip şahı mat etmektir.",
+        "Ayrıca taş kazanmak, merkez kontrolü ve iyi konumlanmak da hedefler arasındadır."
+    ],
+    "tahta": [
+        "Tahta 8x8 yani 64 kareden oluşur.",
+        "Kareler sırayla siyah ve beyaz renktedir.",
+        "Sol altta her zaman siyah kare olmalıdır (a1 karesi)."
+    ],
+    "ilk hamleyi": [
+        "Beyaz taşlarla oynayan oyuncu ilk hamleyi yapar."
+    ],
+    "piyon nasıl hareket eder": [
+        "İleri bir kare gider, ilk hamlede iki kare gidebilir.",
+        "Sadece çapraz şekilde taş alabilir.",
+        "Geçerken alma ve terfi gibi özel kuralları vardır."
+    ],
+    "Vezir nasıl hareket eder": [
+        "Vezir, yatay, dikey ve çapraz yönlerde sınırsız kare gidebilir."
+    ],
+    "geri": [
+        "Çoğu taş geri gidebilir ama piyon yalnızca ileri gider."
+    ],
+    "piyon vezir olabilir mi": [
+        "Evet, piyon son sıraya ulaştığında vezir dahil herhangi bir taşa terfi edebilir."
+    ],
+    "rok nasıl": [
+        "Şah ve kale hiç hareket etmemişse ve arada taş yoksa yapılabilir."
+    ],
+    "terfi": [
+        "Piyon son sıraya ulaştığında vezir, kale, fil ya da at olabilir.",
+        "En çok vezire terfi tercih edilir."
+    ],
+    "Şah ve Mat ": [
+        "Şah tehdit altındaysa ve kaçış yolu yoksa mat olur.",
+        "Mat, oyunun bittiği ve kazananın belirlendiği andır."
+    ],
+    "Pat": [
+        "Oyuncunun hamle sırası geldiğinde geçerli hamlesi yoksa ve şah tehdit altında değilse oyun berabere biter."
+    ],
+    "beraberlik ": [
+        "Pat, üç tekrar, 50 hamle kuralı veya tarafların anlaşmasıyla olabilir.",
+        "Beraberlik oyunun sonucunun eşit olduğu anlamına gelir."
+    ],
+    "iyi bir açılış": [
+        "Merkez kontrolü, taş gelişimi ve şah güvenliği amaçlanır.",
+        "e4, d4 gibi hamleler iyi açılışlara örnektir."
+    ],
+    "daha iyi ": [
+        "Düzenli pratik, maç analizi ve kitap/çevrim içi kaynaklardan öğrenme önerilir.",
+        "Açılış, taktik ve oyun sonu bilgisi artırılmalıdır."
+    ],
+    "Öğrenmenin": [
+        "Temel kuralları öğrendikten sonra uygulamalı oynamak en etkilisidir.",
+        "Eğitim videoları, taktik çözme ve ustaların oyunlarını incelemek faydalıdır."
+    ],
+    "taktik": [
+        "Taş kazanma veya rakibi zor durumda bırakma amaçlı kısa hamle dizileridir.",
+        "Çatal, sıkıştırma, açmaz gibi örnekleri vardır."
+    ],
+    "en basit hatalar": [
+        "Merkezi ihmal etmek, taş kaybetmek ve erken şah saldırısı yapmak.",
+        "Ayrıca gelişmeden önce veziri erken çıkarmak da sık hatalardandır."
+    ],
+    "Şah mat ne demektir": [
+        "Şahın tehdit altında olduğu ve kaçış yolunun kalmadığı durumdur.",
+        "Oyunun bitiş anıdır."
+    ],
+    "Geçerken alma": [
+        "Rakip piyon iki kare ilerlediğinde, kendi piyonunla onu sanki bir kare ilerlemiş gibi çapraz alabilirsin.",
+        "Sadece hemen sonraki hamlede yapılabilir."
+    ],
+    "Sıkıştırma": [
+        "Bir taşın oynarsa daha değerli taşın tehdit altına gireceği durumdur.",
+        "Fil ve vezir gibi uzun menzilli taşlarla yapılır."
+    ],
+    "Tempo": [
+        "Oyunda zaman kazanmak anlamına gelir.",
+        "Gelişimde avantaj sağlamak için kullanılır."
+    ],
+    "oyun sonu": [
+        "Taşların çoğu değiştirildikten sonraki evredir.",
+        "Genellikle şah aktivitesi ve piyon terfisi ön plandadır."
+    ],
+    "derecelendirme ": [
+        "Oyuncuların seviyesini ölçmek için ELO sistemi kullanılır.",
+        "Kazanılan ve kaybedilen oyunlara göre puan değişir.",
+        "Online platformlar da benzer sistemler kullanır."
+    ],
+    "at nasıl hareket eder":[
+      "At L şeklinde hareket eder ve diğer taşların üzerinden atlayabilir."
+    ]
+}

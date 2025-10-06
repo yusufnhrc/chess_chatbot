@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sisteme Giriş</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='giris.css') }}">
+</head>
+<body>
+
+    <div class="header">
+         Sisteme Giriş
+    </div>
+
+    <div class="head">
+        <!-- Başlık üstü alan, istersen burada da içerik gösterebiliriz -->
+    </div>
+
+    <div class="content">
+        <img src="{{ url_for('static', filename='images/logo.jpg') }}" alt="Logo" class="login-image">
+        <h2>Lütfen Bilgilerinizi Girin</h2>
+        <form method="POST" action="/index" class="form-container">
+            <input type="text" name="username" placeholder="Kullanıcı Adı" required>
+            <input type="password" name="password" placeholder="Şifre" required>
+            <button type="submit">Giriş Yap</button>
+        </form>
+    </div>
+
+</body>
+</html>

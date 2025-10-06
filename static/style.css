@@ -1,0 +1,189 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url("/static/images/arka.jpg") no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.sidebar {
+    width: 250px;
+    background: #333;
+    padding: 20px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+}
+
+.chat-container {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+    width: 800px;  /* Genişletildi */
+    height: 650px; /* Yükseklik artırıldı */
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#chat-box {
+    width: 100%;
+    height: 500px; /* Konuşma alanı büyütüldü */
+    overflow-y: auto;
+    border: 1px solid #333;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    background-color: #2a2a2a;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    max-width: 80%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 12px;
+    background-color: #3a3a3a;
+    color: #fff;
+    display: inline-block;
+    position: relative;
+}
+
+/* Kullanıcı ve bot mesajlarını ayrıştır */
+.user-message {
+    align-self: flex-end;
+    background-color: #4caf50;
+}
+
+.bot-message {
+    align-self: flex-start;
+    background-color: #333;
+}
+
+/* Konuşma balonlarına kuyruk eklemek */
+.message::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-style: solid;
+}
+
+.user-message::after {
+    right: -10px;
+    top: 50%;
+    border-width: 8px;
+    border-color: transparent transparent transparent #4caf50;
+}
+
+.bot-message::after {
+    left: -10px;
+    top: 50%;
+    border-width: 8px;
+    border-color: transparent #333 transparent transparent;
+}
+
+#chat-form {
+    display: flex;
+    width: 100%;
+}
+
+#user-input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #555;
+    background-color: #333;
+    color: #fff;
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.logout-button {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    z-index: 1000;
+}
+
+.logout-button form button {
+    padding: 8px 16px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.logout-button form button:hover {
+    background-color: #c9302c;
+}
+
+.title-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.title-icon {
+    flex-shrink: 0;
+}
+
+.title-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: #4caf50;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
